@@ -1,0 +1,588 @@
+2026-02-22 08:41:37.069821 - Waiting for WhatsApp Web login...
+2026-02-22 08:42:03.398552 - Invalid time format for Arun: 2026-01-01 08:40:00
+2026-02-22 08:42:23.413490 - Invalid time format for Arun: 2026-01-01 08:40:00
+2026-02-22 08:42:43.434805 - Invalid time format for Arun: 2026-01-01 08:40:00
+2026-02-22 08:43:03.445176 - Invalid time format for Arun: 2026-01-01 08:40:00
+2026-02-22 08:43:23.473048 - Invalid time format for Arun: 2026-01-01 08:40:00
+2026-02-22 08:43:43.486442 - Invalid time format for Arun: 2026-01-01 08:40:00
+2026-02-22 08:52:35.878334 - Waiting for WhatsApp Web login...
+2026-02-22 09:00:02.126698 - 🚀 Sending message to Arun at 09:00
+2026-02-22 09:00:13.864878 - ❌ Failed to send message to 918122336283 - Message: no such element: Unable to locate element: {"method":"xpath","selector":"//span[@data-icon="send"]"}
+  (Session info: chrome=145.0.7632.110); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xc7f3e3
+	0xc7f424
+	0xa72090
+	0xabc51a
+	0xabc7bb
+	0xafe212
+	0xadee64
+	0xafbb23
+	0xadebb6
+	0xab0319
+	0xab10d4
+	0xed46a4
+	0xecf9a9
+	0xeec940
+	0xc980f8
+	0xc9fe4d
+	0xc87c18
+	0xc87de2
+	0xc718ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 09:18:15.132160 - Waiting for WhatsApp Web login...
+2026-02-22 09:20:00.608460 - 🚀 Sending message to Arun at 09:20
+2026-02-22 09:20:49.512620 - ❌ Failed to send message to 918122336283 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xc7f3e3
+	0xc7f424
+	0xa72090
+	0xabc51a
+	0xabc7bb
+	0xafe212
+	0xadee64
+	0xafbb23
+	0xadebb6
+	0xab0319
+	0xab10d4
+	0xed46a4
+	0xecf9a9
+	0xeec940
+	0xc980f8
+	0xc9fe4d
+	0xc87c18
+	0xc87de2
+	0xc718ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 09:36:22.881109 - Waiting for WhatsApp Web login...
+2026-02-22 09:37:48.456721 - Waiting for WhatsApp Web login...
+2026-02-22 09:40:13.830360 - 🚀 Sending message to Arun at 09:40
+2026-02-22 09:40:41.843961 - ✅ Message sent to 918122336283
+2026-02-22 09:51:15.572134 - Waiting for WhatsApp Web login...
+2026-02-22 09:56:19.148806 - Waiting for WhatsApp Web login...
+2026-02-22 09:57:00.036872 - Waiting for WhatsApp Web login...
+2026-02-22 09:58:47.913824 - Waiting for WhatsApp Web login...
+2026-02-22 10:00:57.017792 - Waiting for WhatsApp Web login...
+2026-02-22 10:05:04.136520 - 🚀 Sending message to Arun at 10:05
+2026-02-22 10:05:05.066351 - ❌ Failed to send message to 918122336283 - Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=145.0.7632.110)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x58f3e3
+	0x58f424
+	0x382090
+	0x37f59e
+	0x372674
+	0x3740dc
+	0x372b17
+	0x372445
+	0x372145
+	0x370258
+	0x37096a
+	0x385b1e
+	0x40c554
+	0x3eee1c
+	0x40bb23
+	0x3eebb6
+	0x3c0319
+	0x3c10d4
+	0x7e46a4
+	0x7df9a9
+	0x7fc940
+	0x5a80f8
+	0x5afe4d
+	0x597c18
+	0x597de2
+	0x5818ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 10:05:25.081764 - 🚀 Sending message to Arun at 10:05
+2026-02-22 10:05:25.354673 - ❌ Failed to send message to 918122336283 - Message: unknown error: net::ERR_INTERNET_DISCONNECTED
+  (Session info: chrome=145.0.7632.110)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x58f3e3
+	0x58f424
+	0x382090
+	0x37f59e
+	0x372674
+	0x3740dc
+	0x372b17
+	0x372445
+	0x372145
+	0x370258
+	0x37096a
+	0x385b1e
+	0x40c554
+	0x3eee1c
+	0x40bb23
+	0x3eebb6
+	0x3c0319
+	0x3c10d4
+	0x7e46a4
+	0x7df9a9
+	0x7fc940
+	0x5a80f8
+	0x5afe4d
+	0x597c18
+	0x597de2
+	0x5818ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 10:05:45.421093 - 🚀 Sending message to Arun at 10:05
+2026-02-22 16:03:49.283191 - Waiting for WhatsApp Web login...
+2026-02-22 16:05:15.967680 - 🚀 Sending message to Arun at 16:05
+2026-02-22 16:06:09.198974 - ❌ Failed to send message to 918122336283 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x392090
+	0x3dc51a
+	0x3dc7bb
+	0x41e212
+	0x3fee64
+	0x41bb23
+	0x3febb6
+	0x3d0319
+	0x3d10d4
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x5a7c18
+	0x5a7de2
+	0x5918ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 16:07:09.297206 - 🚀 Sending message to Arun at 16:07
+2026-02-22 16:07:57.349871 - ❌ Failed to send message to 918122336283 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x392090
+	0x3dc51a
+	0x3dc7bb
+	0x41e212
+	0x3fee64
+	0x41bb23
+	0x3febb6
+	0x3d0319
+	0x3d10d4
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x5a7c18
+	0x5a7de2
+	0x5918ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 16:12:52.281111 - Waiting for WhatsApp Web login...
+2026-02-22 16:14:17.689758 - 🚀 Sending message to Arun at 16:14
+2026-02-22 16:14:32.706435 - ✅ Message sent to 918122336283
+2026-02-22 16:18:15.938033 - 🚀 Sending message to Ravi at 16:18
+2026-02-22 16:19:13.068299 - ❌ Failed to send message to 916380558233 - Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x392090
+	0x3dc51a
+	0x3dc7bb
+	0x41e212
+	0x3fee64
+	0x41bb23
+	0x3febb6
+	0x3d0319
+	0x3d10d4
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x5a7c18
+	0x5a7de2
+	0x5918ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 16:19:33.102405 - 🚀 Sending message to Ravi at 16:19
+2026-02-22 16:19:43.919501 - ✅ Message sent to 916380558233
+2026-02-22 17:22:02.254575 - 🚀 Sending message to Ravi at 17:22
+2026-02-22 17:22:02.261725 - ❌ Failed to send message to 916380558233 - Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.110); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x392090
+	0x380fee
+	0x39fb03
+	0x4056cc
+	0x41b4b9
+	0x3febb6
+	0x3d0319
+	0x3d10d4
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x5a7c18
+	0x5a7de2
+	0x5918ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:24:02.354574 - 🚀 Sending message to Ravi at 17:24
+2026-02-22 17:24:02.357110 - ❌ Failed to send message to 916380558233 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:25:02.410844 - 🚀 Sending message to Arun at 17:25
+2026-02-22 17:25:02.422976 - ❌ Failed to send message to 918122336283 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:25:02.424111 - 🚀 Sending message to Ravi at 17:25
+2026-02-22 17:25:02.426705 - ❌ Failed to send message to 916380558233 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:26:02.508867 - ❌ Invalid time format for Arun: 17:25.17:26
+2026-02-22 17:26:22.542226 - ❌ Invalid time format for Arun: 17:25.17:26
+2026-02-22 17:26:22.543094 - 🚀 Sending message to Ravi at 17:26
+2026-02-22 17:26:22.545814 - ❌ Failed to send message to 916380558233 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:26:42.565635 - 🚀 Sending message to Arun at 17:26
+2026-02-22 17:26:42.567850 - ❌ Failed to send message to 918122336283 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:28:02.655373 - 🚀 Sending message to Arun at 17:28
+2026-02-22 17:28:02.657789 - ❌ Failed to send message to 918122336283 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:28:02.658640 - 🚀 Sending message to Ravi at 17:28
+2026-02-22 17:28:02.661853 - ❌ Failed to send message to 916380558233 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x59f3e3
+	0x59f424
+	0x391ece
+	0x3cf5a7
+	0x3fecd6
+	0x3fa792
+	0x3f9da7
+	0x36526e
+	0x36580e
+	0x365ced
+	0x7f46a4
+	0x7ef9a9
+	0x80c940
+	0x5b80f8
+	0x5bfe4d
+	0x364ec9
+	0x364510
+	0x94097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 17:29:22.958912 - Waiting for WhatsApp Web login...
+2026-02-22 17:30:09.093658 - 🚀 Sending message to Arun at 17:30
+2026-02-22 17:30:22.180497 - ✅ Message sent to 918122336283
+2026-02-22 17:30:25.182070 - 🚀 Sending message to Ravi at 17:30
+2026-02-22 17:30:39.185596 - ✅ Message sent to 916380558233
+2026-02-22 17:32:02.252842 - 🚀 Sending message to Arun at 17:32
+2026-02-22 17:32:10.003321 - ✅ Message sent to 918122336283
+2026-02-22 17:32:13.004679 - ❌ Invalid time format for Arun: 17:33:17:34
+2026-02-22 17:32:13.005501 - ❌ Invalid time format for Ravi: 1/1/2026
+2026-02-22 17:32:13.005930 - 🚀 Sending message to Ravi at 17:32
+2026-02-22 17:32:28.922084 - ✅ Message sent to 916380558233
+2026-02-22 17:32:31.923714 - ❌ Invalid time format for Ravi: 17:33:17:34
+2026-02-22 17:32:51.955200 - ❌ Invalid time format for Ravi: 1/1/2026
+2026-02-22 17:32:51.955784 - ❌ Invalid time format for Ravi: 17:33:17:34
+2026-02-22 17:33:11.985636 - 🚀 Sending message to Arun at 17:33
+2026-02-22 17:33:22.043894 - ✅ Message sent to 918122336283
+2026-02-22 17:33:25.045670 - ❌ Invalid time format for Ravi: 1/1/2026
+2026-02-22 17:33:25.046599 - 🚀 Sending message to Ravi at 17:33
+2026-02-22 17:33:38.118074 - ✅ Message sent to 916380558233
+2026-02-22 17:34:01.143965 - 🚀 Sending message to Arun at 17:34
+2026-02-22 17:34:08.639349 - ✅ Message sent to 918122336283
+2026-02-22 17:34:11.641428 - 🚀 Sending message to Ravi at 17:34
+2026-02-22 17:34:18.959933 - ✅ Message sent to 916380558233
+2026-02-22 18:18:13.480604 - 🚀 Sending message to Arun at 18:18
+2026-02-22 18:18:13.655742 - ❌ Failed to send message to 918122336283 - Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.110); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xecf3e3
+	0xecf424
+	0xcc2090
+	0xcb0fee
+	0xccfb03
+	0xd356cc
+	0xd4b4b9
+	0xd2ebb6
+	0xd00319
+	0xd010d4
+	0x11246a4
+	0x111f9a9
+	0x113c940
+	0xee80f8
+	0xeefe4d
+	0xed7c18
+	0xed7de2
+	0xec18ea
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 18:18:13.657109 - 🚀 Sending message to Ravi at 18:18
+2026-02-22 18:18:13.659995 - ❌ Failed to send message to 916380558233 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xecf3e3
+	0xecf424
+	0xcc1ece
+	0xcff5a7
+	0xd2ecd6
+	0xd2a792
+	0xd29da7
+	0xc9526e
+	0xc9580e
+	0xc95ced
+	0x11246a4
+	0x111f9a9
+	0x113c940
+	0xee80f8
+	0xeefe4d
+	0xc94ec9
+	0xc94510
+	0x127097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 18:30:14.622503 - 🚀 Sending message to Arun at 18:30
+2026-02-22 18:30:14.629509 - ❌ Failed to send message to 918122336283 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xecf3e3
+	0xecf424
+	0xcc1ece
+	0xcff5a7
+	0xd2ecd6
+	0xd2a792
+	0xd29da7
+	0xc9526e
+	0xc9580e
+	0xc95ced
+	0x11246a4
+	0x111f9a9
+	0x113c940
+	0xee80f8
+	0xeefe4d
+	0xc94ec9
+	0xc94510
+	0x127097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 18:30:14.631918 - 🚀 Sending message to Ravi at 18:30
+2026-02-22 18:30:14.637237 - ❌ Failed to send message to 916380558233 - Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xecf3e3
+	0xecf424
+	0xcc1ece
+	0xcff5a7
+	0xd2ecd6
+	0xd2a792
+	0xd29da7
+	0xc9526e
+	0xc9580e
+	0xc95ced
+	0x11246a4
+	0x111f9a9
+	0x113c940
+	0xee80f8
+	0xeefe4d
+	0xc94ec9
+	0xc94510
+	0x127097f
+	0x75b45d49
+	0x77dbd83b
+	0x77dbd7c1
+
+2026-02-22 18:31:31.310845 - Waiting for WhatsApp Web login...
+2026-02-22 18:31:57.434151 - 🚀 Sending message to Arun at 18:31
+2026-02-22 18:32:08.464565 - ✅ Message sent to 918122336283
+2026-02-22 18:32:11.471748 - 🚀 Sending message to Ravi at 18:31
+2026-02-22 18:32:19.117593 - ✅ Message sent to 916380558233
+2026-02-22 18:33:02.200246 - 🚀 Sending message to Arun at 18:33
+2026-02-22 18:33:10.109427 - ✅ Message sent to 918122336283
+2026-02-22 18:34:13.262274 - 🚀 Sending message to Arun at 18:34
+2026-02-22 18:34:26.798729 - ✅ Message sent to 918122336283
+2026-02-22 18:42:10.824645 - 🚀 Sending message to Arun at 18:42
+2026-02-22 18:42:30.551003 - ✅ Message sent to 918122336283
+2026-02-22 19:10:04.102904 - ⚠ Browser session lost. Restarting driver...
+2026-02-22 19:30:00.741306 - 🚀 Sending message to Arun at 19:30
+2026-02-22 19:31:26.229204 - ⚠ Browser session lost. Restarting driver...
+2026-02-22 19:32:12.990932 - 🚀 Sending message to Ravi at 19:30
+2026-02-22 19:32:51.771568 - ✅ Message sent to 916380558233
